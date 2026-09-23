@@ -1,60 +1,76 @@
 <!-- Banner personalizado -->
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0A0A0A,100:00FFA0&text=🚀+Manuel+Dev&fontColor=FFFFFF&fontAlign=50&fontAlignY=40&desc=Desarrollador+de+Software+Creativo&descAlign=50&descAlignY=65&descSize=20" />
 </p>
 
 <!-- Título animado -->
-
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FFA0&center=true&vCenter=true&width=700&lines=👨‍💻+Hola!+Soy+Manuel+Div;💡+Construyo+proyectos+con+impacto;🌍+Transformo+ideas+en+realidad" alt="Typing Title"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FFA0&center=true&vCenter=true&width=700&lines=👨‍💻+¡Hola!+Soy+Manuel+Dev;⚡+Especialista+en+Desarrollo+Backend;💡+Transformo+ideas+en+soluciones+escalables" alt="Typing Title"/>
 </div>
 
 ---
 
-## 🌟 Sobre mí
+## <img src="https://img.icons8.com/fluency/32/user-male-circle.png" width="28" valign="bottom"/> Sobre mí
 
-Soy **Manuel Div**, apasionado del **desarrollo de software**.
-Aquí no solo verás código, verás ideas hechas realidad con estilo.
+Soy **Manuel Dev**, desarrollador de software enfocado principalmente en el **desarrollo backend**, diseño de arquitecturas limpias y modelado de bases de datos. Me apasiona construir sistemas sólidos, eficientes y crear soluciones tecnológicas con impacto real.
 
-* 🎓 Estudiante en *Análisis y Desarrollo de Software (SENA)*
-* 💡 Siempre aprendiendo y aplicando lo nuevo
-* 🌈 Me gusta crear proyectos que destaquen y tengan impacto
-* 📫 Contáctame: [manuel7xs@gmail.com](mailto:manuel7xs@gmail.com)
+* <img src="https://img.icons8.com/fluency/20/student-registration.png" width="18"/> Tecnólogo en **Análisis y Desarrollo de Software (SENA)**
+* <img src="https://img.icons8.com/fluency/20/server.png" width="18"/> **Especialidad:** Desarrollo Backend con **Python (FastAPI, Flask)** y gestión de **MySQL**
+* <img src="https://img.icons8.com/fluency/20/web-design.png" width="18"/> **Frontend Web:** Interfaces limpias con **HTML5, CSS3, JavaScript** nativo y **Bootstrap**
+* <img src="https://img.icons8.com/fluency/20/structure.png" width="18"/> **Arquitectura:** Aplicación de patrones de diseño, MVC y estándares **PEP 8**
+* <img src="https://img.icons8.com/fluency/20/mail-network.png" width="18"/> Contáctame: [jorgemanuelsantanablanco2@gmail.com](mailto:jorgemanuelsantanablanco2@gmail.com)
 
 ---
 
-## 🚀 Tecnologías y Herramientas
+## <img src="https://img.icons8.com/fluency/32/console.png" width="28" valign="bottom"/> Tecnologías y Herramientas
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,bootstrap,mysql,git,github,vscode,figma&perline=6" />
+<div align="center">
+
+### <img src="https://img.icons8.com/fluency/24/database.png" width="20"/> Backend & Bases de Datos
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,mysql&perline=4" />
 </p>
 
+### <img src="https://img.icons8.com/fluency/24/layout.png" width="20"/> Frontend & Diseño UI/UX
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,figma&perline=5" />
+</p>
+
+### <img src="https://img.icons8.com/fluency/24/maintenance.png" width="20"/> Herramientas & Cloud
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,cloudflare&perline=4" />
+</p>
+
+</div>
+
 ---
 
-## 📌 Proyectos Destacados
+## <img src="https://img.icons8.com/fluency/32/star.png" width="28" valign="bottom"/> Proyectos Destacados
 
 <div align="center">
 
 <table>
 <tr>
-<td align="center" width="300">
-  <img src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/64/000000/external-ai-robotics-flaticons-lineal-color-flat-icons.png" width="60"/>
-  <h3>Traductor de Lengua de Señas</h3>
-  <p>IA y visión por computadora para accesibilidad inclusiva.</p>
-  <a href="https://github.com/joker627/proyecto-sena"><b>🔗 Ver proyecto</b></a>
-</td>
-<td align="center" width="300">
+<td align="center" width="300" valign="top">
+  <br/>
   <img src="https://img.icons8.com/fluency/64/000000/comic-book.png" width="60"/>
   <h3>YumeZone</h3>
-  <p>Plataforma estilo Webtoon para cómics digitales.</p>
-  <a href="https://github.com/joker627/yumezone"><b>🔗 Ver proyecto</b></a>
+  <p>Plataforma estilo Webtoon para cómics y mangas digitales con lectura fluida e interactiva.</p>
+  <a href="https://github.com/joker627/yumezone"><b><img src="https://img.icons8.com/fluency/16/external-link.png" width="14"/> Ver Proyecto</b></a>
 </td>
-<td align="center" width="300">
-  <img src="https://img.icons8.com/fluency/64/000000/android.png" width="60"/>
-  <h3>App Creativa</h3>
-  <p>Prototipo móvil hecho con Python y JavaScript.</p>
-  <a href="https://github.com/joker627"><b>🔗 Ver repos</b></a>
+<td align="center" width="300" valign="top">
+  <br/>
+  <img src="https://img.icons8.com/fluency/64/000000/shopping-cart.png" width="60"/>
+  <h3>UparShop</h3>
+  <p>E-commerce enfocado en la comercialización y gestión de componentes de hardware tecnológico.</p>
+  <a href="https://github.com/joker627/uparshop"><b><img src="https://img.icons8.com/fluency/16/external-link.png" width="14"/> Ver Proyecto</b></a>
+</td>
+<td align="center" width="300" valign="top">
+  <br/>
+  <img src="https://img.icons8.com/fluency/64/000000/elections.png" width="60"/>
+  <h3>VotaSENA</h3>
+  <p>Sistema interactivo de votación y plataforma de campaña para la representación estudiantil SENA.</p>
+  <a href="https://github.com/joker627/vota-sena"><b><img src="https://img.icons8.com/fluency/16/external-link.png" width="14"/> Ver Proyecto</b></a>
 </td>
 </tr>
 </table>
@@ -63,20 +79,32 @@ Aquí no solo verás código, verás ideas hechas realidad con estilo.
 
 ---
 
-## 📊 Mis estadísticas en GitHub
+## <img src="https://img.icons8.com/fluency/32/analytics.png" width="28" valign="bottom"/> Estadísticas en GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=joker627&show_icons=true&theme=radical&hide_border=true&border_radius=20&title_color=00FFA0&text_color=FFFFFF&icon_color=00FFA0" height="170"/>
+  <img src="https://ghstats.dev/api/sparkline?username=joker627&theme=gruvbox&days=30&width=350&height=90&border_radius=7" alt="Contribution Sparkline" />
+</p>
 
+<p align="center">
+  <img src="https://ghstats.dev/api/card?username=joker627&theme=midnight_sakura&border_radius=11.5&custom_title=stats" alt="GitHub Stats Card" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=joker627&theme=radical&hide_border=true&border_radius=20&ring=00FFA0&fire=FF007F&currStreakLabel=FFFFFF" height="170"/>
 </p>
 
+<p align="center">
+  <img src="https://ghstats.dev/api/langs?username=joker627&theme=gruvbox&custom_title=stats&max_langs=12&layout=vertical_list" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://ghstats.dev/api/mini?username=joker627&theme=sakura&metric=hours&color=54F527&style=for-the-badge" alt="GitHub Mini Badge" />
+  <img src="https://ghstats.dev/api/mini?username=joker627&theme=light&metric=contributions&color=54F527&style=plastic" alt="GitHub Mini Badge" />
+</p>
+
 ---
 
-## 🌐 Conectemos
+## <img src="https://img.icons8.com/fluency/32/share.png" width="28" valign="bottom"/> Conectemos
 
 <p align="center">
   <a href="mailto:jorgemanuelsantanablanco2@gmail.com"><img src="https://img.shields.io/badge/Gmail-FF4136?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -87,7 +115,6 @@ Aquí no solo verás código, verás ideas hechas realidad con estilo.
 ---
 
 <!-- Footer -->
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0A0A0A,100:00FFA0"/>
 </p>
