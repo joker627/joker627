@@ -1,25 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="100%" height="100%">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#151126"/><stop offset=".56" stop-color="#211638"/><stop offset="1" stop-color="#321B3C"/></linearGradient>
-    <linearGradient id="paper" x1="211" y1="61" x2="419" y2="231" gradientUnits="userSpaceOnUse"><stop stop-color="#F7D9EF"/><stop offset="1" stop-color="#D6BCFF"/></linearGradient>
-    <linearGradient id="word" x1="129" y1="244" x2="510" y2="244" gradientUnits="userSpaceOnUse"><stop stop-color="#FFA4D7"/><stop offset=".53" stop-color="#D9A5FF"/><stop offset="1" stop-color="#A5DDFE"/></linearGradient>
-    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="matrix(0 180 -250 0 320 147)" gradientUnits="userSpaceOnUse"><stop stop-color="#CF75FF" stop-opacity=".22"/><stop offset="1" stop-color="#CF75FF" stop-opacity="0"/></radialGradient>
-    <filter id="soft" x="108" y="41" width="424" height="223" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="19"/></filter>
+    
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0E17" />
+      <stop offset="50%" stop-color="#0E1624" />
+      <stop offset="100%" stop-color="#070A10" />
+    </linearGradient>
+
+    
+    <radialGradient id="spiritGlow" cx="50%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0A0E17" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="toriiGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="55%" stop-color="#14B8A6" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+
+    
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="50%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+
+    
+    <linearGradient id="pageGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E8F0" />
+      <stop offset="48%" stop-color="#F8FAFC" />
+      <stop offset="50%" stop-color="#CBD5E1" />
+      <stop offset="52%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+
+    
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
   </defs>
-  <rect width="640" height="300" rx="22" fill="url(#bg)"/><rect width="640" height="300" rx="22" fill="url(#halo)"/>
-  <circle cx="321" cy="138" r="94" fill="#C076FF" fill-opacity=".24" filter="url(#soft)"/>
-  <circle cx="93" cy="61" r="1.5" fill="#FFD5F2"/><circle cx="536" cy="77" r="2" fill="#E6CBFF"/><circle cx="503" cy="225" r="1.5" fill="#FFC1E6"/><circle cx="139" cy="198" r="1" fill="#D9C8FF"/>
-  <g transform="translate(225 35)">
-    <path d="M32 20h142v169c-27-15-53-15-78 0-21-12-42-14-64-5V20Z" fill="#211934" stroke="#CBA5FF" stroke-opacity=".66" stroke-width="2" transform="rotate(7 32 20)"/>
-    <path d="M34 19h142v169c-27-15-53-15-78 0-21-12-42-14-64-5V19Z" fill="url(#paper)" stroke="#FFE4F4" stroke-width="2"/>
-    <path d="M104 20v159" stroke="#9D84B8" stroke-opacity=".54" stroke-width="2"/>
-    <path d="M46 34h47v54H46z" fill="#B56BC4"/><path d="M48 36h43v50H48z" fill="#8A4D9C"/>
-    <path d="M55 77c7-16 14-24 23-25 4 0 7 3 12 11v23H48v-8l7-1Z" fill="#E5A3D3"/><circle cx="75" cy="53" r="8" fill="#F6C4E2"/>
-    <path d="M115 36h47v54h-47z" fill="#C6A0DB"/><path d="M120 79c9-11 17-18 27-17 5 1 10 5 15 12v12h-47v-7l5 0Z" fill="#8364B5"/><circle cx="145" cy="53" r="9" fill="#F4CEEB"/>
-    <path d="M48 103h43m-43 9h37m30-9h45m-45 9h39" stroke="#887394" stroke-width="3" stroke-linecap="round"/>
-    <path d="m171 28 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="#FFE39A"><animate attributeName="opacity" values=".55;1;.55" dur="2.4s" repeatCount="indefinite"/></path>
+
+  
+  <rect width="640" height="300" rx="22" fill="url(#bgGrad)" />
+  <rect x="1" y="1" width="638" height="298" rx="21" fill="none" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <circle cx="320" cy="145" r="145" fill="url(#spiritGlow)" />
+
+  
+  <circle cx="115" cy="68" r="2.2" fill="#2DD4BF" opacity="0.8" />
+  <circle cx="528" cy="78" r="2.5" fill="#FBBF24" opacity="0.85" />
+  <circle cx="152" cy="212" r="1.8" fill="#8B5CF6" opacity="0.75" />
+  <circle cx="496" cy="224" r="2.2" fill="#2DD4BF" opacity="0.75" />
+  <circle cx="205" cy="110" r="1.5" fill="#F8FAFC" opacity="0.5" />
+  <circle cx="442" cy="128" r="1.5" fill="#F8FAFC" opacity="0.5" />
+
+  
+  
+  
+  <g filter="url(#glow)">
+    
+    <polygon points="246,84 264,84 260,236 242,236" fill="url(#toriiGrad)" />
+    <polygon points="376,84 394,84 398,236 380,236" fill="url(#toriiGrad)" />
+
+    
+    <rect x="238" y="226" width="26" height="10" rx="2" fill="#0F766E" stroke="#FBBF24" stroke-width="1" />
+    <rect x="376" y="226" width="26" height="10" rx="2" fill="#0F766E" stroke="#FBBF24" stroke-width="1" />
+
+    
+    <rect x="228" y="106" width="184" height="11" rx="2" fill="url(#toriiGrad)" />
+
+    
+    <rect x="311" y="79" width="18" height="28" rx="2" fill="#0A0E17" stroke="url(#goldGrad)" stroke-width="2" />
+    <circle cx="320" cy="93" r="3" fill="#FBBF24" />
+
+    
+    <path d="M 206 66 Q 320 82 434 66 L 426 84 Q 320 96 214 84 Z" fill="url(#toriiGrad)" />
+    
+    <path d="M 206 66 Q 320 82 434 66" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" />
   </g>
-  <text x="320" y="250" fill="url(#word)" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" letter-spacing="-.8" text-anchor="middle">lectorkami<animate attributeName="fill-opacity" values=".82;1;.82" dur="3.2s" repeatCount="indefinite"/></text>
-  <path d="M219 264h202" stroke="url(#word)" stroke-opacity=".55" stroke-width="1"/>
-  <text x="320" y="282" fill="#C1B4D0" font-family="monospace" font-size="8" letter-spacing="2.4" text-anchor="middle">HISTORIAS PARA LEER A TU RITMO</text>
+
+  
+  
+  
+  <g transform="translate(0, 8)">
+    
+    <path d="M 254 134 L 320 144 L 386 134 L 390 212 Q 355 204 320 216 Q 285 204 250 212 Z" fill="#0F172A" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linejoin="round" />
+
+    
+    <path d="M 258 130 Q 289 126 320 138 Q 351 126 382 130 L 384 205 Q 352 197 320 209 Q 288 197 256 205 Z" fill="url(#pageGrad)" />
+
+    
+    <line x1="320" y1="138" x2="320" y2="209" stroke="#94A3B8" stroke-width="1.8" />
+
+    
+    <rect x="268" y="142" width="42" height="24" rx="2" fill="#14B8A6" opacity="0.22" stroke="#0F766E" stroke-width="1" />
+    <line x1="268" y1="173" x2="306" y2="173" stroke="#64748B" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="268" y1="180" x2="298" y2="180" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="268" y1="187" x2="308" y2="187" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" />
+
+    
+    <rect x="330" y="142" width="42" height="24" rx="2" fill="#8B5CF6" opacity="0.20" stroke="#6D28D9" stroke-width="1" />
+    <line x1="330" y1="173" x2="370" y2="173" stroke="#64748B" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="330" y1="180" x2="362" y2="180" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="330" y1="187" x2="372" y2="187" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" />
+  </g>
+
+  
+  
+  
+  <g filter="url(#glow)">
+    <path d="M 320 116 C 328 128, 336 136, 333 147 C 331 154, 326 158, 320 158 C 314 158, 309 154, 307 147 C 304 136, 312 128, 320 116 Z" fill="url(#goldGrad)" />
+    <path d="M 320 130 C 324 137, 327 142, 325 148 C 324 152, 322 154, 320 154 C 318 154, 316 152, 315 148 C 313 142, 316 137, 320 130 Z" fill="#FFFBEB" />
+  </g>
+
+  
+  <path d="M 392 124 L 395 132 L 403 135 L 395 138 L 392 146 L 389 138 L 381 135 L 389 132 Z" fill="#FBBF24" opacity="0.9" />
+
+  
+  <line x1="210" y1="262" x2="430" y2="262" stroke="url(#toriiGrad)" stroke-width="2" stroke-linecap="round" opacity="0.65" />
 </svg>
