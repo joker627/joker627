@@ -75,7 +75,7 @@ También construyo interfaces web. Me interesa cuidar el producto completo: desd
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/joker627/yumezone"><img src="assets/lectorkami.svg" alt="Lectorkami, plataforma para leer cómics y mangas" width="100%" /></a>
+      <a href="https://github.com/joker627/lectorkami"><img src="assets/lectorkami.svg" alt="Lectorkami, plataforma para leer cómics y mangas" width="100%" /></a>
       <sub>01 / LECTURA DIGITAL</sub>
       <h3><a href="https://github.com/joker627/yumezone">Lectorkami ↗</a></h3>
       <p>Un espacio para descubrir y leer cómics y mangas digitales con una experiencia inspirada en el formato webtoon.</p>
