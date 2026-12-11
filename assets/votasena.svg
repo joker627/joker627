@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#11180F"/><stop offset="1" stop-color="#1D2B19"/></linearGradient>
+    <linearGradient id="lime" x1="210" y1="45" x2="438" y2="245" gradientUnits="userSpaceOnUse"><stop stop-color="#D5F58B"/><stop offset="1" stop-color="#65D69B"/></linearGradient>
+    <filter id="glow" x="166" y="22" width="310" height="270" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+  <rect width="640" height="300" rx="22" fill="url(#bg)"/>
+  <circle cx="321" cy="147" r="96" fill="#9DE66D" fill-opacity=".16" filter="url(#glow)"/>
+  <path d="M76 76h106M458 76h106M91 220h92m284 0h82" stroke="#C5E7AB" stroke-opacity=".13"/>
+  <g transform="translate(224 40)">
+    <path d="M22 21h148v177H22z" rx="12" fill="#182719" stroke="#A7DB8A" stroke-opacity=".82" stroke-width="2"/>
+    <path d="M22 43h148" stroke="#A7DB8A" stroke-opacity=".4"/>
+    <circle cx="36" cy="32" r="3" fill="#B7F487"/><circle cx="47" cy="32" r="3" fill="#B7F487" fill-opacity=".5"/>
+    <rect x="48" y="67" width="96" height="84" rx="8" fill="#213A22" stroke="#8ACE78" stroke-opacity=".62"/>
+    <path d="m72 109 15 15 34-39" stroke="url(#lime)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M55 166h82" stroke="#D5EBCB" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/>
+    <path d="M74 183h44" stroke="#D5EBCB" stroke-opacity=".32" stroke-width="3" stroke-linecap="round"/>
+    <path d="m179 87 8 8-8 8-8-8 8-8Z" fill="#CFF88B"/><circle cx="14" cy="155" r="4" fill="#CFF88B"/>
+  </g>
+  <text x="320" y="274" fill="#EFF9E8" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="600" letter-spacing="4" text-anchor="middle">VOTASENA</text>
+</svg>

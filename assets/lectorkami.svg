@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#151126"/><stop offset=".56" stop-color="#211638"/><stop offset="1" stop-color="#321B3C"/></linearGradient>
+    <linearGradient id="paper" x1="211" y1="61" x2="419" y2="231" gradientUnits="userSpaceOnUse"><stop stop-color="#F7D9EF"/><stop offset="1" stop-color="#D6BCFF"/></linearGradient>
+    <linearGradient id="word" x1="129" y1="244" x2="510" y2="244" gradientUnits="userSpaceOnUse"><stop stop-color="#FFA4D7"/><stop offset=".53" stop-color="#D9A5FF"/><stop offset="1" stop-color="#A5DDFE"/></linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="matrix(0 180 -250 0 320 147)" gradientUnits="userSpaceOnUse"><stop stop-color="#CF75FF" stop-opacity=".22"/><stop offset="1" stop-color="#CF75FF" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="108" y="41" width="424" height="223" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="19"/></filter>
+  </defs>
+  <rect width="640" height="300" rx="22" fill="url(#bg)"/><rect width="640" height="300" rx="22" fill="url(#halo)"/>
+  <circle cx="321" cy="138" r="94" fill="#C076FF" fill-opacity=".24" filter="url(#soft)"/>
+  <circle cx="93" cy="61" r="1.5" fill="#FFD5F2"/><circle cx="536" cy="77" r="2" fill="#E6CBFF"/><circle cx="503" cy="225" r="1.5" fill="#FFC1E6"/><circle cx="139" cy="198" r="1" fill="#D9C8FF"/>
+  <g transform="translate(225 35)">
+    <path d="M32 20h142v169c-27-15-53-15-78 0-21-12-42-14-64-5V20Z" fill="#211934" stroke="#CBA5FF" stroke-opacity=".66" stroke-width="2" transform="rotate(7 32 20)"/>
+    <path d="M34 19h142v169c-27-15-53-15-78 0-21-12-42-14-64-5V19Z" fill="url(#paper)" stroke="#FFE4F4" stroke-width="2"/>
+    <path d="M104 20v159" stroke="#9D84B8" stroke-opacity=".54" stroke-width="2"/>
+    <path d="M46 34h47v54H46z" fill="#B56BC4"/><path d="M48 36h43v50H48z" fill="#8A4D9C"/>
+    <path d="M55 77c7-16 14-24 23-25 4 0 7 3 12 11v23H48v-8l7-1Z" fill="#E5A3D3"/><circle cx="75" cy="53" r="8" fill="#F6C4E2"/>
+    <path d="M115 36h47v54h-47z" fill="#C6A0DB"/><path d="M120 79c9-11 17-18 27-17 5 1 10 5 15 12v12h-47v-7l5 0Z" fill="#8364B5"/><circle cx="145" cy="53" r="9" fill="#F4CEEB"/>
+    <path d="M48 103h43m-43 9h37m30-9h45m-45 9h39" stroke="#887394" stroke-width="3" stroke-linecap="round"/>
+    <path d="m171 28 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="#FFE39A"><animate attributeName="opacity" values=".55;1;.55" dur="2.4s" repeatCount="indefinite"/></path>
+  </g>
+  <text x="320" y="250" fill="url(#word)" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" letter-spacing="-.8" text-anchor="middle">lectorkami<animate attributeName="fill-opacity" values=".82;1;.82" dur="3.2s" repeatCount="indefinite"/></text>
+  <path d="M219 264h202" stroke="url(#word)" stroke-opacity=".55" stroke-width="1"/>
+  <text x="320" y="282" fill="#C1B4D0" font-family="monospace" font-size="8" letter-spacing="2.4" text-anchor="middle">HISTORIAS PARA LEER A TU RITMO</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="94" viewBox="0 0 900 94" fill="none">
+  <defs><linearGradient id="b" x1="0" y1="0" x2="900" y2="94" gradientUnits="userSpaceOnUse"><stop stop-color="#101620"/><stop offset="1" stop-color="#142131"/></linearGradient><linearGradient id="a" x1="65" y1="0" x2="810" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#8DD3FF"/><stop offset="1" stop-color="#8BE8D2"/></linearGradient></defs>
+  <rect width="900" height="94" rx="13" fill="url(#b)"/><rect x=".5" y=".5" width="899" height="93" rx="12.5" stroke="#DFECFF" stroke-opacity=".11"/>
+  <text x="28" y="57" fill="#8DD3FF" font-family="monospace" font-size="13" letter-spacing="2">04</text><path d="M67 26v42" stroke="#8DD3FF" stroke-opacity=".5"/>
+  <text x="91" y="40" fill="#91A1B1" font-family="monospace" font-size="9" letter-spacing="2.5">CAJA DE HERRAMIENTAS</text><text x="91" y="65" fill="#EDF4FC" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600">Tecnologías para cada capa</text>
+  <path d="M688 47h170" stroke="#8DD3FF" stroke-opacity=".17"/><path d="M688 47h36" stroke="url(#a)" stroke-width="2"><animate attributeName="d" values="M688 47h36;M822 47h36;M688 47h36" dur="4.8s" repeatCount="indefinite"/></path>
+</svg>

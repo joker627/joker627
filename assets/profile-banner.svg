@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="420" viewBox="0 0 1200 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="24" y1="4" x2="1132" y2="420" gradientUnits="userSpaceOnUse"><stop stop-color="#0B100E"/><stop offset=".62" stop-color="#101813"/><stop offset="1" stop-color="#15261B"/></linearGradient>
+    <linearGradient id="lime" x1="90" y1="150" x2="604" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#D5F995"/><stop offset=".55" stop-color="#92EDB7"/><stop offset="1" stop-color="#72C9D8"/></linearGradient>
+    <linearGradient id="edge" x1="690" y1="70" x2="1115" y2="346" gradientUnits="userSpaceOnUse"><stop stop-color="#B7F274"/><stop offset="1" stop-color="#00E99A"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 250 -330 0 970 186)" gradientUnits="userSpaceOnUse"><stop stop-color="#00E99A" stop-opacity=".17"/><stop offset="1" stop-color="#00E99A" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0v42" stroke="#D9F6D9" stroke-opacity=".045"/></pattern>
+    <filter id="soft-glow" x="670" y="45" width="540" height="390" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="28"/></filter>
+    <mask id="hello-line-one" maskUnits="userSpaceOnUse" x="0" y="0" width="450" height="220"><rect x="67" width="0" height="220" fill="#fff"><animate attributeName="width" values="0;0;193;193;0;0" keyTimes="0;.0143;.0909;.2857;.3623;1" dur="28s" repeatCount="indefinite"/></rect></mask>
+    <mask id="hello-line-two" maskUnits="userSpaceOnUse" x="0" y="0" width="450" height="220"><rect x="67" width="0" height="220" fill="#fff"><animate attributeName="width" values="0;0;180;180;0;0" keyTimes="0;.1036;.175;.2036;.275;1" dur="28s" repeatCount="indefinite"/></rect></mask>
+    <mask id="api-line-one" maskUnits="userSpaceOnUse" x="0" y="0" width="450" height="220"><rect x="67" width="0" height="220" fill="#fff"><animate attributeName="width" values="0;0;203;203;0;0" keyTimes="0;.3768;.4574;.8891;.9697;1" dur="28s" repeatCount="indefinite"/></rect></mask>
+    <mask id="api-line-two" maskUnits="userSpaceOnUse" x="0" y="0" width="450" height="220"><rect x="67" width="0" height="220" fill="#fff"><animate attributeName="width" values="0;0;178;178;0;0" keyTimes="0;.4716;.5423;.8078;.8784;1" dur="28s" repeatCount="indefinite"/></rect></mask>
+    <mask id="api-line-three" maskUnits="userSpaceOnUse" x="0" y="0" width="450" height="220"><rect x="67" width="0" height="220" fill="#fff"><animate attributeName="width" values="0;0;258;258;0;0" keyTimes="0;.5566;.659;.6946;.797;1" dur="28s" repeatCount="indefinite"/></rect></mask>
+    <mask id="name-mask" maskUnits="userSpaceOnUse" x="0" y="100" width="600" height="100"><rect x="64" y="100" width="0" height="100" fill="#fff"><animate attributeName="width" from="0" to="480" begin=".015s" dur="2.8s" fill="freeze"/></rect></mask>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="url(#bg)"/><rect width="1200" height="420" rx="24" fill="url(#grid)"/><rect width="1200" height="420" rx="24" fill="url(#glow)"/>
+  <path d="M0 389.5h1200" stroke="url(#edge)" stroke-opacity=".48"/>
+  <text x="70" y="85" fill="#A8B9AB" font-family="monospace" font-size="12" letter-spacing="3">DESARROLLADOR DE SOFTWARE · COLOMBIA</text>
+  <text x="64" y="184" fill="url(#lime)" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="700" letter-spacing="-5" mask="url(#name-mask)">MANUELDEV</text>
+  <rect x="66" y="117" width="4" height="79" rx="2" fill="#D5F995">
+    <animate attributeName="x" from="67" to="544" begin=".015s" dur="2.8s" fill="freeze"/>
+    <animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="72" y="232" fill="#EEF4EF" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500">Ideas claras. Software que hace la diferencia.</text>
+  <text x="72" y="276" fill="#98A69B" font-family="monospace" font-size="13" letter-spacing="1">PYTHON  ·  BACKEND  ·  APIs  ·  WEB</text>
+  <g transform="translate(70 316)">
+    <circle cx="8" cy="8" r="4" fill="#B7F274"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="23" y="12" fill="#C2D1C4" font-family="monospace" font-size="11" letter-spacing="1">CONSTRUYENDO ALGO NUEVO</text>
+    <path d="M222 8h26" stroke="#B7F274" stroke-opacity=".55"><animate attributeName="stroke-opacity" values=".15;.8;.15" dur="2s" repeatCount="indefinite"/></path>
+  </g>
+  <ellipse cx="924" cy="213" rx="220" ry="133" fill="#00E99A" fill-opacity=".14" filter="url(#soft-glow)"/>
+  <g opacity=".55" stroke="url(#edge)">
+    <ellipse cx="932" cy="204" rx="235" ry="129" stroke-opacity=".24" transform="rotate(-24 932 204)"><animateTransform attributeName="transform" type="rotate" from="-24 932 204" to="336 932 204" dur="48s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="932" cy="204" rx="205" ry="154" stroke-opacity=".18" transform="rotate(28 932 204)"><animateTransform attributeName="transform" type="rotate" from="28 932 204" to="-332 932 204" dur="62s" repeatCount="indefinite"/></ellipse>
+    <circle cx="932" cy="204" r="139" stroke-opacity=".15"/>
+  </g>
+  <g transform="translate(980 43)">
+    <rect width="166" height="34" rx="6" fill="#101A13" stroke="#B7F274" stroke-opacity=".58"/>
+    <circle cx="16" cy="17" r="4" fill="#B7F274"><animate attributeName="r" values="3;4.5;3" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="29" y="21" fill="#D9E8D8" font-family="monospace" font-size="10" letter-spacing="1">FASTAPI</text>
+    <path d="M112 11v12m-5-6h10" stroke="#8DE6B1" stroke-width="1.4" stroke-linecap="round"/>
+    <circle cx="133" cy="17" r="2" fill="#72C9D8"><animate attributeName="opacity" values=".25;1;.25" dur="1.6s" repeatCount="indefinite"/></circle>
+  </g>
+  <g transform="translate(716 88)">
+    <rect x="0" y="0" width="450" height="270" rx="10" fill="#0D130F" stroke="#B7F274" stroke-opacity=".45"/>
+    <path d="M0 43h450" stroke="#E4F3E4" stroke-opacity=".1"/>
+    <circle cx="19" cy="19" r="4" fill="#F47876"/><circle cx="33" cy="19" r="4" fill="#E9C96F"/><circle cx="47" cy="19" r="4" fill="#83D98C"/>
+    <text x="225" y="27" fill="#8B988D" font-family="monospace" font-size="11" text-anchor="middle">manuel.py</text>
+    <text x="26" y="91" fill="#738078" font-family="monospace" font-size="14">01</text><text x="26" y="128" fill="#738078" font-family="monospace" font-size="14">02</text><text x="26" y="165" fill="#738078" font-family="monospace" font-size="14">03</text>
+    <g mask="url(#hello-line-one)"><text x="67" y="91" fill="#A9DA88" font-family="monospace" font-size="14">print</text><text x="109" y="91" fill="#D5DED6" font-family="monospace" font-size="14">(</text><text x="118" y="91" fill="#E9CD78" font-family="monospace" font-size="14">"Hola, mundo!"</text><text x="251" y="91" fill="#D5DED6" font-family="monospace" font-size="14">)</text></g>
+    <g mask="url(#hello-line-two)"><text x="67" y="128" fill="#75847A" font-family="monospace" font-size="13"># una idea empieza aquí</text></g>
+    <g mask="url(#api-line-one)"><text x="67" y="91" fill="#E9CD78" font-family="monospace" font-size="14">@app.get</text><text x="144" y="91" fill="#A9DA88" font-family="monospace" font-size="14">("/api/saludo")</text></g>
+    <g mask="url(#api-line-two)"><text x="67" y="128" fill="#C49BEF" font-family="monospace" font-size="14">async def</text><text x="152" y="128" fill="#D5DED6" font-family="monospace" font-size="14"> saludar():</text></g>
+    <path d="M94 146v21" stroke="#B7F274" stroke-opacity=".22" stroke-dasharray="2 4"/>
+    <g mask="url(#api-line-three)"><text x="101" y="165" fill="#C49BEF" font-family="monospace" font-size="14">return</text><text x="154" y="165" fill="#D5DED6" font-family="monospace" font-size="14"> {</text><text x="172" y="165" fill="#A9DA88" font-family="monospace" font-size="14">"mensaje"</text><text x="244" y="165" fill="#D5DED6" font-family="monospace" font-size="14">: "Hola"}</text></g>
+    <rect x="67" y="78" width="2.5" height="17" rx="1" fill="#D5F995">
+      <animate attributeName="x" values="67;67;260;67;247;247;67;260;67;67;270;67;245;67;325;325;67;245;67;270;67;67" keyTimes="0;.0143;.0909;.1036;.175;.2036;.275;.2857;.3623;.3768;.4574;.4716;.5423;.5566;.659;.6946;.797;.8078;.8784;.8891;.9697;1" dur="28s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="78;78;78;115;115;115;115;78;78;78;78;115;115;152;152;152;152;115;115;78;78;78" keyTimes="0;.0143;.0909;.1036;.175;.2036;.275;.2857;.3623;.3768;.4574;.4716;.5423;.5566;.659;.6946;.797;.8078;.8784;.8891;.9697;1" dur="28s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;.1;1" dur=".9s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="0" y="210" width="450" height="59" rx="0" fill="#0D130F"/>
+    <path d="M0 209h450" stroke="#E4F3E4" stroke-opacity=".1"/>
+    <circle cx="23" cy="240" r="4" fill="#B7F274"><animate attributeName="r" values="3.5;5;3.5" dur="1.8s" repeatCount="indefinite"/></circle>
+    <text x="38" y="244" fill="#D9E8D8" font-family="monospace" font-size="11"><animate attributeName="opacity" values="1;.35;1" dur="8s" repeatCount="indefinite"/>ESCRIBIENDO CÓDIGO</text>
+    <text x="425" y="244" fill="#75847A" font-family="monospace" font-size="10" text-anchor="end">Python 3.14</text>
+  </g>
+  <text x="1130" y="400" fill="#728076" font-family="monospace" font-size="9" text-anchor="end" letter-spacing="2">MANUELDEV / PORTAFOLIO</text>
+</svg>

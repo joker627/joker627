@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" fill="none">
+  <defs><linearGradient id="trail" x1="170" y1="64" x2="1030" y2="64" gradientUnits="userSpaceOnUse"><stop stop-color="#B7F274"/><stop offset="1" stop-color="#00E99A"/></linearGradient></defs>
+  <path d="M150 64h900" stroke="#D8E8D8" stroke-opacity=".12" stroke-width="1"/>
+  <path d="M150 64h900" stroke="url(#trail)" stroke-opacity=".45" stroke-width="1" stroke-dasharray="4 13"/>
+  <circle cx="150" cy="64" r="23" fill="#111914" stroke="#B7F274" stroke-opacity=".5"/><circle cx="600" cy="64" r="23" fill="#111914" stroke="#B7F274" stroke-opacity=".5"/><circle cx="1050" cy="64" r="23" fill="#111914" stroke="#B7F274" stroke-opacity=".5"/>
+  <text x="150" y="69" fill="#D5F995" font-family="monospace" font-size="13" text-anchor="middle">01</text><text x="600" y="69" fill="#D5F995" font-family="monospace" font-size="13" text-anchor="middle">02</text><text x="1050" y="69" fill="#D5F995" font-family="monospace" font-size="13" text-anchor="middle">03</text>
+  <text x="150" y="111" fill="#A6B4A8" font-family="monospace" font-size="9" letter-spacing="2" text-anchor="middle">ENTENDER</text><text x="600" y="111" fill="#A6B4A8" font-family="monospace" font-size="9" letter-spacing="2" text-anchor="middle">DISEÑAR</text><text x="1050" y="111" fill="#A6B4A8" font-family="monospace" font-size="9" letter-spacing="2" text-anchor="middle">CONSTRUIR</text>
+  <circle r="4" fill="#E2FFB2"><animateMotion dur="5s" repeatCount="indefinite" path="M150 64H1050"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="5s" repeatCount="indefinite"/></circle>
+  <circle r="2" fill="#00E99A" opacity=".7"><animateMotion dur="5s" begin=".22s" repeatCount="indefinite" path="M150 64H1050"/></circle>
+</svg>

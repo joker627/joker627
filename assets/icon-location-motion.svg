@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
+  <path d="M14 25s8-7.4 8-14a8 8 0 1 0-16 0c0 6.6 8 14 8 14Z" stroke="#B7F274" stroke-width="1.8"/>
+  <circle cx="14" cy="11" r="3" stroke="#8DE6B1" stroke-width="1.8"/>
+  <circle cx="14" cy="11" r="7" stroke="#B7F274" stroke-opacity=".6"><animate attributeName="r" values="4;8;4" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0;.7" dur="2.4s" repeatCount="indefinite"/></circle>
+</svg>
